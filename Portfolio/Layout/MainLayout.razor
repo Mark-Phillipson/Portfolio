@@ -1,0 +1,42 @@
+﻿
+
+@inherits LayoutComponentBase
+@inject Portfolio.ThemeService ThemeService
+
+@code {
+    private string currentTheme = "dark";
+
+    protected override async Task OnInitializedAsync()
+    {
+        currentTheme = await ThemeService.GetThemeAsync();
+        await SetTheme(currentTheme);
+    }
+
+    private async Task ToggleTheme()
+    {
+        currentTheme = currentTheme == "dark" ? "light" : "dark";
+        await SetTheme(currentTheme);
+    }
+
+    private async Task SetTheme(string theme)
+    {
+        await ThemeService.SetThemeAsync(theme);
+        StateHasChanged();
+    }
+}
+
+<div class="page">
+    <div class="sidebar">
+        <NavMenu />
+    </div>
+
+    <main>
+        <div class="top-row px-4">
+            <button class="btn btn-link" @onclick="ToggleTheme">@((currentTheme == "dark") ? "🌙 Dark" : "☀️ Light")</button>
+        </div>
+
+        <article class="content px-4">
+            @Body
+        </article>
+    </main>
+</div>

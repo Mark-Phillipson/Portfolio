@@ -1,0 +1,48 @@
+# Blazor WebAssembly & ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+.vscode/
+wwwroot/dist/
+wwwroot/node_modules/
+wwwroot/lib/
+wwwroot/css/app.bundle.css
+wwwroot/css/app.bundle.min.css
+wwwroot/css/app.bundle.css.map
+wwwroot/css/app.bundle.min.css.map
+wwwroot/js/app.bundle.js
+wwwroot/js/app.bundle.min.js
+wwwroot/js/app.bundle.js.map
+wwwroot/js/app.bundle.min.js.map
+# Rider
+.idea/
+# OS generated
+.DS_Store
+Thumbs.db
+# Logs
+*.log
+# Publish
+publish/
+# Azure Pipelines
+*.azure-pipelines.yml
+# Service worker build artifacts
+wwwroot/service-worker-assets.js
+wwwroot/service-worker.js.build
+wwwroot/service-worker.published.js.build
+# User secrets
+secrets.json
+# npm
+package-lock.json
+yarn.lock
+node_modules/
+# Test results
+TestResults/
+# Coverage
+coverage/
+# Others
+*.swp
+*.tmp
