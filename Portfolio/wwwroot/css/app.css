@@ -138,3 +138,16 @@ code {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
     text-align: start;
 }
+
+/* Strong global overrides for project descriptions to ensure readability in themes */
+body[data-theme="dark"] .projects-page .project-desc,
+[data-bs-theme="dark"] .projects-page .project-desc {
+    color: rgba(255,255,255,0.98) !important;
+    opacity: 1 !important;
+}
+
+body[data-theme="light"] .projects-page .project-desc,
+[data-bs-theme="light"] .projects-page .project-desc {
+    color: rgba(0,0,0,0.9) !important;
+    opacity: 1 !important;
+}

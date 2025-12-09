@@ -1,0 +1,36 @@
+/* Overrides loaded after compiled styles to ensure contrast for project descriptions.
+   Approach: expose a single CSS variable `--project-desc-color` that the component
+   uses. This avoids trying to match Blazor's runtime-generated scoped attribute
+   and is stable across builds. */
+
+/* Dark theme: set the project description color variable to near-white */
+body[data-theme="dark"],
+[data-bs-theme="dark"] {
+    --project-desc-color: rgba(255,255,255,0.98);
+}
+
+/* Light theme: set the project description color variable to near-black */
+body[data-theme="light"],
+[data-bs-theme="light"] {
+    --project-desc-color: rgba(0,0,0,0.95);
+}
+
+/* Default fallback when no theme attribute exists */
+:root:not([data-bs-theme]):not([data-theme]) {
+    --project-desc-color: var(--bs-body-color, rgba(0,0,0,0.85));
+}
+
+/* Back-compat explicit overrides: keep a final, high-specificity rule in case
+   other styles still try to set color directly. These simply read the variable
+   which gives us a single place to control the color. */
+body[data-theme="dark"] .projects-page .project-desc,
+[data-bs-theme="dark"] .projects-page .project-desc {
+    color: var(--project-desc-color) !important;
+    opacity: 1 !important;
+}
+
+body[data-theme="light"] .projects-page .project-desc,
+[data-bs-theme="light"] .projects-page .project-desc {
+    color: var(--project-desc-color) !important;
+    opacity: 1 !important;
+}

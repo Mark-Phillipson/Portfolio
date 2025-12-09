@@ -32,7 +32,8 @@
 
 .project-desc {
     margin: 0.25rem 0 0 2.4rem;
-    color: rgba(0,0,0,0.65);
+    /* use a theme-aware variable so global theme overrides don't need scoped attribute matching */
+    color: var(--project-desc-color, rgba(0,0,0,0.65));
     font-size: 0.95rem;
 }
 
@@ -51,3 +52,5 @@
         margin-left: 2.6rem;
     }
 }
+
+/* Color is controlled via the --project-desc-color variable (see overrides.css) */
