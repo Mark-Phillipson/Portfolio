@@ -3,7 +3,7 @@
 Build a Blazor WebAssembly PWA portfolio with a modern orange-accented design, Cascadia Code font, dark/light mode, markdown blog (supporting images, tags/categories, and syntax-highlighted code snippets), Azure Application Insights analytics, and a contact form using Azure Communication Services for email. Deploy to Azure Static Web Apps.
 
 ### Steps
-1. Scaffold a Blazor WebAssembly PWA project.
+1. Scaffold a Blazor WebAssembly PWA project. ✅
 2. Set up navigation: Home, About, Projects, Skills, Blog (with tags/categories), Contact.
 3. Implement dark/light mode toggle with persistent user preference.
 4. Build a blog system that loads markdown files, supports tags/categories, images, and syntax-highlighted code snippets.
