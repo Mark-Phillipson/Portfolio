@@ -1,8 +1,15 @@
 @page "/about"
 
 <PageTitle>About</PageTitle>
+<link rel="stylesheet" href="css/about.css" />
 
-<h1>About <strong>Mark Phillipson</strong></h1>
+<h1>About <strong>Mark Phillipson</strong>
+    <svg width="48" height="48" viewBox="0 0 48 48" role="img" aria-hidden="false" xmlns="http://www.w3.org/2000/svg" style="vertical-align:middle;margin-left:0.5rem;">
+        <title>Profile</title>
+        <circle cx="24" cy="14" r="8" fill="#374151" />
+        <ellipse cx="24" cy="34" rx="16" ry="9" fill="#374151" />
+    </svg>
+</h1>
 
 
 <div class="about-blazor">
@@ -54,27 +61,28 @@
         
     </ul>
     <div style="display:flex;align-items:center;gap:0.75rem;margin-top:0.25rem;">
-            <svg width="96" height="96" viewBox="0 0 96 96" role="img" aria-hidden="false" xmlns="http://www.w3.org/2000/svg" style="flex:0 0 72px;">
-                <title>Keyboards and Mice Not Preferred</title>
-                <!-- larger keyboard base spilling left/right -->
-                <rect x="-8" y="36" width="72" height="26" rx="3" fill="#374151" />
-                <!-- key rows -->
-                <rect x="-4" y="42" width="56" height="8" rx="2" fill="#9ca3af" />
-                <g fill="#9ca3af">
-                    <rect x="-4" y="52" width="8" height="6" rx="1" />
-                    <rect x="6" y="52" width="8" height="6" rx="1" />
-                    <rect x="16" y="52" width="8" height="6" rx="1" />
-                    <rect x="26" y="52" width="8" height="6" rx="1" />
-                    <rect x="36" y="52" width="8" height="6" rx="1" />
+            <svg width="120" height="120" viewBox="0 0 120 120" role="img" aria-hidden="false" xmlns="http://www.w3.org/2000/svg" style="flex:0 0 96px;">
+                <title>Keyboard Prohibition</title>
+                <!-- solid, larger keyboard body so it reads clearly behind the prohibition -->
+                <rect x="6" y="30" width="108" height="50" rx="6" fill="#0f172a" stroke="#e2e8f0" stroke-width="2" />
+                <!-- visible key caps for contrast (with subtle stroke) -->
+                <g fill="#f8fafc" stroke="#0f172a" stroke-width="0.6">
+                    <rect x="12" y="38" width="18" height="10" rx="2" />
+                    <rect x="34" y="38" width="18" height="10" rx="2" />
+                    <rect x="56" y="38" width="18" height="10" rx="2" />
+                    <rect x="78" y="38" width="18" height="10" rx="2" />
+                    <rect x="12" y="52" width="12" height="8" rx="1" />
+                    <rect x="26" y="52" width="12" height="8" rx="1" />
+                    <rect x="40" y="52" width="12" height="8" rx="1" />
+                    <rect x="54" y="52" width="12" height="8" rx="1" />
+                    <rect x="68" y="52" width="12" height="8" rx="1" />
+                    <rect x="82" y="52" width="12" height="8" rx="1" />
                 </g>
-                <!-- larger mouse spilling to the right -->
-                <ellipse cx="70" cy="50" rx="16" ry="18" fill="#374151" />
-                <rect x="66" y="36" width="8" height="18" rx="3" fill="#9ca3af" />
-                <!-- red prohibition circle and diagonal overlay -->
-                <circle cx="44" cy="48" r="36" fill="none" stroke="#dc2626" stroke-width="6" />
-                <line x1="18" y1="78" x2="78" y2="18" stroke="#dc2626" stroke-width="6" stroke-linecap="round" />
+                <!-- red prohibition circle and diagonal overlay (keeps contrast) -->
+                <circle cx="60" cy="55" r="48" fill="none" stroke="#dc2626" stroke-width="8" />
+                <line x1="18" y1="100" x2="102" y2="18" stroke="#dc2626" stroke-width="8" stroke-linecap="round" />
             </svg>
-            <span>I use a microphone — keyboards and mice are dangerous to health.</span>
+            <span>I use a microphone — <s>keyboards and mice</s> are <strong>dangerous</strong> to health.</span>
         </div>
     <div style="margin-bottom:1em;">
         <a href="https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:0.5rem;font-weight:bold; color:#512bd4; text-decoration:none;">

@@ -1,0 +1,12 @@
+.about-blazor s {
+  text-decoration: line-through !important;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #dc2626; /* red to match prohibition */
+  text-decoration-skip-ink: none;
+  color: inherit;
+}
+
+/* Make sure large icons and spans align nicely */
+.about-blazor svg, .about-blazor img, .about-blazor i.bi {
+  vertical-align: middle;
+}
