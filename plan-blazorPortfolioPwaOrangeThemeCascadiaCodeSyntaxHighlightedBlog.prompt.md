@@ -7,7 +7,7 @@ Build a Blazor WebAssembly PWA portfolio with a modern orange-accented design, C
 2. Set up navigation: Home, About, Projects, Skills, Blog (with tags/categories), Contact.
 3. Implement dark/light mode toggle with persistent user preference.
 4. Build a blog system that loads markdown files, supports tags/categories, images, and syntax-highlighted code snippets.
-5. Add a contact form with validation and email sending via Azure Communication Services.
+5. Add a contact form with validation and email sending via Azure Communication Services.A
 6. Integrate Azure Application Insights for analytics.
 7. Apply a modern design with orange accents and Cascadia Code font (avoid purple).
 8. Add PWA features: manifest, service worker, offline support.
